@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:modelhandling/screen/student_screen.dart';
-
+import 'package:modelhandling/screen/Chat_Screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async {
@@ -25,9 +24,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Student Info Manager',
+      title: 'Flutter Demo',
       theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue)),
-      home: const StudentPage(),
+      home: const ChatPage(username: 'Deon josef Pineda'),
     );
   }
-}
+} 
